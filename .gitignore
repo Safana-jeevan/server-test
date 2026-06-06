@@ -1,0 +1,35 @@
+# Core WordPress Configuration
+wp-config.php
+wp-config-sample.php
+
+# WordPress uploads and cache
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/backups/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+
+# Ignore default plugins and themes
+wp-content/plugins/hello.php
+# wp-content/themes/twenty*/
+
+# Logs and debug files
+*.log
+debug.log
+
+# Node & Composer dependencies (if any)
+node_modules/
+npm-debug.log*
+yarn-error.log
+vendor/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
